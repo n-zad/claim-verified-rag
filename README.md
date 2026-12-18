@@ -1,7 +1,6 @@
 # Claim-Verified RAG: Checking Each Cited Claim Before Answering
 
-**Author:** Nickzad Bayati  
-**Project Batch:** PSG 10  
+**Author:** Nickzad Bayati
 
 ## Overview
 
