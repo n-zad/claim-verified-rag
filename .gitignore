@@ -1,0 +1,33 @@
+# Local credentials and Python/Jupyter caches.
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# temporary ignore
+data/old/
+notebooks/old*.ipynb
+README_old.md
+
+# Dataset files that stay local (data/<dataset>/). Only the source lists, discovery
+# lists and the chunked passages.jsonl are tracked; everything below is regenerable.
+data/*/raw/
+data/*/processed/
+data/*/cache/
+data/*/indexes/
+*.zip
+
+# Local CPU smoke-test runs (notebook 05); full runs live on Google Drive.
+evaluation/results/smoke/
+
+# The archives of the latest dev and test runs are tracked; the extracted folders are not.
+!evaluation/results/dev/*.zip
+!evaluation/results/test/*.zip
+evaluation/results/dev/*/
+evaluation/results/test/*/
+
+# Gradio
+.gradio/

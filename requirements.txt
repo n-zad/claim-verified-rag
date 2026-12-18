@@ -1,0 +1,33 @@
+# For CUDA, install compatible GPU builds of torch and llama-cpp-python first.
+# https://pytorch.org/get-started/locally/
+# https://github.com/abetlen/llama-cpp-python#installation
+
+# Source collection, document conversion, and hybrid chunking.
+requests
+beautifulsoup4
+docling
+docling-core[chunking]
+pypdf
+
+# Data handling and results analysis.
+numpy
+pandas
+matplotlib
+
+# Embeddings, answer generation, and claim-verification gates.
+torch
+transformers
+sentence-transformers
+huggingface-hub
+sentencepiece
+protobuf
+llama-cpp-python
+google-genai
+
+# Demo interface (app/).
+gradio
+
+# Jupyter kernel and notebook displays (including VS Code).
+ipykernel
+ipython
+itables
