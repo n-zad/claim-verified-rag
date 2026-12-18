@@ -8,6 +8,10 @@ This project compares standard retrieval-augmented generation (RAG) with claim-v
 
 All configurations share the corpus, retriever and answer model, so differences in results come from the verification gate.
 
+![The demo answering a question: the answer with its cited source, and a table showing how the LLM judge checked the claim](docs/images/demo.png)
+
+*The Gradio demo (`app/app.py`) with Gemini 3.5 Flash-Lite and the default per-claim LLM judge. Each claim is shown only if the judge finds it supported by the excerpts it cites.*
+
 Project documents:
 - [Results](docs/results.md)
 - [Limitations and future work](docs/limitations-and-future-work.md)
