@@ -222,7 +222,3 @@ Command-line options and behavior not described here are in each module's docstr
      3. `--gold` sets gold passages independently of any run.
    - Choose gold passages from the whole corpus, not from one run's excerpts, or recall is 1 by construction. Use the smallest set that answers the question.
    - After merging, rebuild notebook 07, or set `UPLOAD_LABELS = True` there.
-
-## Proposal Revision 1
-
-The scope was narrowed from general graduate course enrollment policies to the degree requirements of the SJSU MS AI program, with the corpus and example queries updated to match. The comparison of standard and claim-verified RAG is unchanged.
