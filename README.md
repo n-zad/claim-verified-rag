@@ -222,3 +222,7 @@ Command-line options and behavior not described here are in each module's docstr
      3. `--gold` sets gold passages independently of any run.
    - Choose gold passages from the whole corpus, not from one run's excerpts, or recall is 1 by construction. Use the smallest set that answers the question.
    - After merging, rebuild notebook 07, or set `UPLOAD_LABELS = True` there.
+
+## License
+
+The code and documentation are released under the [MIT License](LICENSE). The corpus in `data/sjsu_msai_pages/`, and the page excerpts quoted in `evaluation/` (the judge cases and the run archives), come from publicly available San José State University web pages and PDFs. That text belongs to SJSU and is not covered by the MIT License; it is included only to reproduce the experiments.
